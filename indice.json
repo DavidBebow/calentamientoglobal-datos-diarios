@@ -1,0 +1,17 @@
+{
+ "v": 1,
+ "generado": "2026-12-26T13:03:04Z",
+ "municipios": 2999,
+ "sin_prevision_vigente": 6,
+ "bloques_nuevos": {
+  "prevision_dias": 2993,
+  "rango": 882,
+  "acumulado_otono": 2822,
+  "acumulado_mes": 2502,
+  "embalses": 2787,
+  "frio": 2993,
+  "nieve": 1867
+ },
+ "ruta": "m/<ine5>.json",
+ "libro": "hist/AAAA-MM/<prov>.jsonl"
+}
